@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333333;
+    line-height: 1.6;
+}
+
+header, footer {
+    background-color: #e74c3c;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+    margin-top: 40px;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    opacity: 0.85;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #c0392b;
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.producto, .resumen, .datos, .confirmacion {
+    background: #ffffff;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e2e2;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.producto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.producto h3 {
+    margin: 0 0 6px 0;
+    color: #222222;
+    font-size: 1.15rem;
+}
+
+.producto p {
+    margin: 4px 0;
+    color: #666666;
+    font-size: 0.95rem;
+}
+
+.controles, .controles-producto {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+button {
+    border: none;
+    background-color: #e74c3c;
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #c0392b;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+button.secundario {
+    background-color: #555555;
+    margin-bottom: 20px;
+}
+
+button.secundario:hover {
+    background-color: #333333;
+}
+
+.total {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222222;
+    text-align: right;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px solid #eeeeee;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    font-weight: bold;
+    color: #444444;
+    margin-bottom: 6px;
+    display: block;
+    font-size: 0.95rem;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font: inherit;
+    background-color: #fafafa;
+    color: #333333;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #e74c3c;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.15);
+}
+
+.confirmacion {
+    border-color: #27ae60;
+    background-color: #f4fbf4;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px 10px;
+    }
+    .producto {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    main {
+        margin-top: 20px;
+        padding: 0 12px;
+    }
+}

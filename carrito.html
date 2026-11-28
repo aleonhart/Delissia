@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carrito de compras Delissia</title>
+
+    <link rel="stylesheet" href="carrito.css">
+    <script src="carrito.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>¡Tu pedido!</h1>
+
+        <nav>
+            <a href="index.html">Restaurantes</a>
+            <a href="index2.html">Comidas</a>
+            <a href=#carrito>Carrito <span id="contador">(0)</span></a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Mi carrito de compras 🛒</h2>
+
+        <section id="carrito" class="seccion-carrito">
+
+            <h3>Productos seleccionados</h3>
+
+            <div id="carrito-vacio">
+                <p>Tu carrito está vacío.</p>
+                <a href="index2.html">Ver comidas</a>
+            </div>
+
+            <div id="lista-carrito"></div>
+
+            <button id="vaciar-carrito" type="button" hidden>
+                Vaciar carrito
+            </button>
+
+        </section>
+
+        <!-- RESUMEN -->
+        <section class="resumen">
+
+            <h3>Resumen de compra</h3>
+
+            <p>
+                Cantidad de productos:
+                <span id="cantidad-productos">0</span>
+            </p>
+
+            <p>
+                Subtotal:
+                <span id="subtotal">$0</span>
+            </p>
+
+            <p>
+                Domicilio:
+                <span id="domicilio">$0</span>
+            </p>
+
+            <h3>
+                Total:
+                <span id="total">$0</span>
+            </h3>
+
+        </section>
+
+        <section class="formulario">
+
+            <h2>Datos para el domicilio</h2>
+
+            <form id="formulario-pedido">
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="telefono">Número de celular:</label>
+                <input type="tel" id="telefono"
+                       pattern="[0-9]{10}"
+                       title="Ingresa un número de 10 dígitos"
+                       required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" required>
+
+                <label for="ciudad">Ciudad:</label>
+                <input type="text" id="ciudad" required>
+
+                <label for="barrio">Barrio:</label>
+                <input type="text" id="barrio" required>
+
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion"
+                       placeholder="Ej: Calle 10 # 20-30"
+                       required>
+
+                <label for="indicaciones">
+                    Indicaciones adicionales:
+                </label>
+                <textarea id="indicaciones" rows="3"
+                          placeholder="Apartamento, torre, referencias...">
+                </textarea>
+
+                <label for="pago">Método de pago:</label>
+
+                <select id="pago" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="Efectivo">Efectivo</option>
+                    <option value="Transferencia">Transferencia</option>
+                    <option value="Tarjeta">Tarjeta</option>
+                </select>
+
+                <button type="submit" id="finalizar-pedido">
+                    Confirmar pedido
+                </button>
+
+                <p id="mensaje" role="alert"></p>
+
+            </form>
+
+        </section>
+
+        <section id="confirmacion" tabindex="-1" hidden>
+
+            <h2>¡Pedido confirmado! ✅</h2>
+
+            <p id="detalle-confirmacion"></p>
+
+            <a href="index.html">
+                Volver al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Todos los derechos reservados - Delissia</p>
+    </footer>
+
+</body>
+</html>

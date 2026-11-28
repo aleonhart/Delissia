@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delissia - Tienda Online</title>
+    <link rel="stylesheet" href="styles2.css">
+    <script defer src="script2.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <h1>Delissia</h1>
+        </div>
+
+        <nav class="nav">
+            <ul class="nav__lista">
+                <li><a href="index.html">← Volver a restaurantes</a></li>
+                <li><a href="#restaurante1">Burger House 🍔</a></li>
+                <li><a href="#restaurante2">Pizza Express 🍕</a></li>
+                <li><a href="#restaurante3">Crunchy Chicken 🍗</a></li>
+            </ul>
+        </nav>
+
+        <a href="carrito.html" class="header__carrito">
+            <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="Icono Carrito">
+            <p>Carrito: <span id="contador">0</span></p>
+        </a>
+    </header>
+
+    <h2 class="titulo-principal">Nuestros Productos</h2>
+
+    <div class="contenido">
+        <main class="area-productos">
+            
+            <section class="productos" id="restaurante1">
+                <div class="contenedor">
+                    <h2>Burguer House 🍔</h2>
+                    <div class="tarjetas" id="rest1"></div>
+                </div>
+            </section>
+
+            <section class="productos" id="restaurante2">
+                <div class="contenedor">
+                    <h2>Pizza Express 🍕</h2>
+                    <div class="tarjetas" id="rest2"></div>
+                </div>
+            </section>
+
+            <section class="productos" id="restaurante3">
+                <div class="contenedor">
+                    <h2>Crunchy Chicken 🍗</h2>
+                    <div class="tarjetas" id="rest3"></div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="carrito">
+            <h2>Tu carrito</h2>
+            <ul id="lista-carrito"></ul>
+            <p class="total">Total: <span id="total">$0</span></p>
+            <button id="vaciar" class="btn-secundario">Limpiar Carrito</button>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p>Derechos reservados &copy; 2026 - Delissia</p>  
+    </footer>
+
+</body>
+</html>
