@@ -1,18 +1,13 @@
-
-// Recuperar los productos guardados (Cambiado a "carritoCafé" para que coincida con tu catálogo)
 let carrito = JSON.parse(
     sessionStorage.getItem("carritoCafé")
 ) || [];
 
-// Precio del domicilio
 let costoDomicilio = 5000;
 
-// Mostrar precios en pesos colombianos
 function pesos(numero) {
     return "$" + numero.toLocaleString("es-CO");
 }
 
-// Guardar el carrito
 function guardarCarrito() {
     sessionStorage.setItem(
         "carritoCafé",
@@ -22,7 +17,6 @@ function guardarCarrito() {
     mostrarCarrito();
 }
 
-// Mostrar los productos en pantalla
 function mostrarCarrito() {
 
     let lista = document.getElementById("lista-carrito");
@@ -79,17 +73,14 @@ function mostrarCarrito() {
         tarjeta.querySelector(".restaurante").textContent =
             producto.restaurante || "Restaurante";
 
-        // Disminuir cantidad
         tarjeta.querySelector(".menos").onclick = function() {
             cambiarCantidad(producto.id, -1);
         };
 
-        // Aumentar cantidad
         tarjeta.querySelector(".mas").onclick = function() {
             cambiarCantidad(producto.id, 1);
         };
 
-        // Eliminar producto
         tarjeta.querySelector(".eliminar").onclick = function() {
             eliminarProducto(producto.id);
         };
@@ -98,7 +89,6 @@ function mostrarCarrito() {
 
     });
 
-    // Calcular domicilio
     let domicilio = 0;
 
     if (carrito.length > 0) {
@@ -107,7 +97,6 @@ function mostrarCarrito() {
 
     let total = subtotal + domicilio;
 
-    // Mostrar resultados
     let contadorEl = document.getElementById("contador");
     if (contadorEl) contadorEl.textContent = "(" + cantidadTotal + ")";
 
@@ -123,20 +112,18 @@ function mostrarCarrito() {
     let totalEl = document.getElementById("total");
     if (totalEl) totalEl.textContent = pesos(total);
 
-    // Mostrar mensaje si no hay productos
+
+
     let carritoVacioEl = document.getElementById("carrito-vacio");
     if (carritoVacioEl) carritoVacioEl.hidden = carrito.length > 0;
 
-    // Ocultar botón de vaciar si está vacío
     let vaciarCarritoEl = document.getElementById("vaciar-carrito");
     if (vaciarCarritoEl) vaciarCarritoEl.hidden = carrito.length === 0;
 
-    // Desactivar confirmar si no hay productos
     let finalizarPedidoEl = document.getElementById("finalizar-pedido");
     if (finalizarPedidoEl) finalizarPedidoEl.disabled = carrito.length === 0;
 }
 
-// Cambiar cantidad de productos
 function cambiarCantidad(id, cambio) {
 
     let producto = carrito.find(function(p) {
@@ -156,7 +143,6 @@ function cambiarCantidad(id, cambio) {
     }
 }
 
-// Eliminar producto
 function eliminarProducto(id) {
 
     carrito = carrito.filter(function(producto) {
@@ -166,7 +152,6 @@ function eliminarProducto(id) {
     guardarCarrito();
 }
 
-// Vaciar carrito
 let btnVaciar = document.getElementById("vaciar-carrito");
 if (btnVaciar) {
     btnVaciar.onclick = function() {
@@ -178,7 +163,6 @@ if (btnVaciar) {
     };
 }
 
-// Confirmar pedido
 let formPedido = document.getElementById("formulario-pedido");
 if (formPedido) {
     formPedido.onsubmit = function(evento) {
@@ -240,5 +224,4 @@ if (formPedido) {
     };
 }
 
-// Cargar carrito al abrir la página
 mostrarCarrito();

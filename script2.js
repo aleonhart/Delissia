@@ -5,7 +5,7 @@ const productosRest1 = [
         precio: 18000,
         presentacion: "125 g de carne",
         descripcion: "Carne, queso, lechuga, tomate y salsas.",
-        imagen: "https://chatgpt.com/a1795c36-33bc-4684-8e7f-3048671dd44d"
+        imagen: "IMG/hm_1.png"
     },
     {
         id: "p002",
@@ -13,7 +13,7 @@ const productosRest1 = [
         precio: 25000,
         presentacion: "250 g de carne",
         descripcion: "Doble carne, doble queso y tocineta.",
-        imagen: "https://chatgpt.com/af74e05f-ecff-475b-861e-0f9359e02c9a"
+        imagen: "IMG/hm_2.png"
     },
     {
         id: "p003",
@@ -21,7 +21,7 @@ const productosRest1 = [
         precio: 23000,
         presentacion: "125 g de carne",
         descripcion: "Carne, aros de cebolla, queso y salsa BBQ.",
-        imagen: "https://chatgpt.com/5a81bcc5-58ea-4e10-a1c0-78e01af2ca68"
+        imagen: "IMG/hm_3.png"
     }
 ];
 
@@ -32,7 +32,7 @@ const productosRest2 = [
         precio: 22000,
         presentacion: "4, 6 y 8 porcionmes",
         descripcion: "Jamón, piña y queso mozzarella.",
-        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkJA_CrAg-5niWLGRvjdf_rbjwF9kvGKQfaP8ynZs2-Hw193bdr0kB9hIY&s=10"
+        imagen: "IMG/pz_1.png"
     },
     {
         id: "p005",
@@ -40,7 +40,7 @@ const productosRest2 = [
         precio: 24000,
         presentacion: "4, 6 y 8 porciones",
         descripcion: "Pepperoni, queso mozzarella y salsa de tomate.",
-        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuU0FpaW00_xOXHAUzB4MVv9UkVtvY-4WxStbWKwEvkw&s=10"
+        imagen: "IMG/pz_2.png"
     },
     {
         id: "p006",
@@ -48,7 +48,7 @@ const productosRest2 = [
         precio: 28000,
         presentacion: "4, 6 y 8 porciones",
         descripcion: "Jamón, pepperoni, tocineta y queso.",
-        imagen: "https://eliteapartments.co/wp-content/uploads/2023/10/Disfrutar-del-mejor-cafe-en-una-finca-montanera-Quimbaya.jpg"
+        imagen: "IMG/pz_3.png"
     }
 ];
 
@@ -59,7 +59,7 @@ const productosRest3 = [
         precio: 22000,
         presentacion: "1-3 personas",
         descripcion: "Tres piezas de pollo apanado con papas fritas.",
-        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkJA_CrAg-5niWLGRvjdf_rbjwF9kvGKQfaP8ynZs2-Hw193bdr0kB9hIY&s=10"
+        imagen: "IMG/pl_1.png"
     },
     {
         id: "p008",
@@ -67,7 +67,7 @@ const productosRest3 = [
         precio: 20000,
         presentacion: "2-3 personas",
         descripcion: "Seis alitas de pollo bañadas en salsa BBQ.",
-        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuU0FpaW00_xOXHAUzB4MVv9UkVtvY-4WxStbWKwEvkw&s=10"
+        imagen: "IMG/pl_2.png"
     },
     {
         id: "p009",
@@ -75,7 +75,7 @@ const productosRest3 = [
         precio: 17000,
         presentacion: "2-3 personas",
         descripcion: "Diez nuggets acompañados de papas fritas.",
-        imagen: "https://eliteapartments.co/wp-content/uploads/2023/10/Disfrutar-del-mejor-cafe-en-una-finca-montanera-Quimbaya.jpg"
+        imagen: "IMG/pl_3.png"
     }
 ];
 
